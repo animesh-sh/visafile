@@ -3,7 +3,7 @@
 import { useState } from "react";
 import { Play } from "lucide-react";
 
-const videoUrl = "https://www.youtube.com/watch?v=IomQnHifsFU";
+const videoUrl = "https://www.youtube.com/watch?v=sQGvsXneqL4";
 
 export function DemoVideo() {
   const [isPlaying, setIsPlaying] = useState(false);
@@ -14,8 +14,8 @@ export function DemoVideo() {
         {isPlaying ? (
           <iframe
             className="absolute inset-0 h-full w-full"
-            src="https://www.youtube-nocookie.com/embed/IomQnHifsFU?autoplay=1"
-            title="VisaFile MVP Demo"
+            src="https://www.youtube-nocookie.com/embed/sQGvsXneqL4?autoplay=1"
+            title="VisaFile Product Demo"
             allow="autoplay; encrypted-media; picture-in-picture; web-share"
             referrerPolicy="strict-origin-when-cross-origin"
             allowFullScreen

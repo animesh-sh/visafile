@@ -1,5 +1,7 @@
 # DS-160 Puppeteer boilerplate
 
+[Watch the VisaFile product demo](https://youtu.be/sQGvsXneqL4) · [Explore VisaFile](https://visafile-phi.vercel.app/)
+
 This project opens the official CEAC DS-160 page and selects a configured
 application location. CAPTCHA completion, review, signing, and submission are
 intentionally left to the applicant.
