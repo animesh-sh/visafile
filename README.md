@@ -1,5 +1,7 @@
 # DS-160 MVP
 
+[Watch the VisaFile product demo](https://youtu.be/sQGvsXneqL4) · [Explore VisaFile](https://visafile-phi.vercel.app/)
+
 Schema-driven intake → API → worker → live CAPTCHA/corrections → confirmation PDF.
 
 ## Quick start (no Docker) — `LOCAL_STACK=true`
